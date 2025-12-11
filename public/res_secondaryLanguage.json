@@ -1,0 +1,88 @@
+{
+    "basic_info": {
+      "description_header": "Hi",
+      "description": "👋 I'm Nirali Vekariya. Fictional person for preview purposes :) I'm working with newest front-end frameworks like  React . What you are seeing now is portfolio template from Nirali. If you like this portfolio template, make sure to ⭐ the repository to make it more recognizable for other users. Thank you 💜",
+      "section_name": {
+        "about": "About Me",
+        "projects": "Projects",
+        "skills": "Skills",
+        "experience": "Experience"
+      }
+    },
+    "projects": [
+     {
+          "name": "CSS 3",
+          "class": "devicon-css3-plain",
+          "level": "95"
+        },
+        {
+          "name": "React",
+          "class": "devicon-Reactjs-plain",
+          "level": "80"
+        },
+       {
+        "title": "coza store",
+        "startDate": "2025",
+        "description": "Personal project for study subject. I was responsible for testing clothing website that optimizes images with popular algorithms used by developer editors like visual studio. I've earned A grade :)",
+        "images": [
+          "images/portfolio/cloth/p1.jpg",
+          "images/portfolio/cloth/insta-2.jpg"
+        ],
+        "url": "https://github.com/Nirali157/Javascriptwebsite",
+        "technologies": [
+         
+          {
+            "class": "devicon-javascript-plain",
+            "name": "JavaScript"
+          }
+        ]
+      },
+      {
+        "title": "Organic Food Store",
+        "startDate": "2024",
+        "description": "One of the first apps I was working on my internship. I had to develop website  that shows organic food in website. This was also my first project in Bootstrap. I've learned a lot!",
+        "images": [
+          "images/portfolio/food/fresh-vegetables-img.jpg",
+          "images/portfolio/food/fress-part-img.jpg"
+        ],
+        "url": "https://github.com/Nirali157/bootstrapwebsite",
+        "technologies": [
+          {
+            "class": "devicon-bootstrap-plain",
+            "name": "Bootstrap"
+          }
+        ]
+      }
+    ],
+    "experience":  [
+      {
+        "company": "Redkraft EnterPrise Pvt. Ltd",
+        "title": "Team Leader",
+        "years": "08.2020-10.2023",
+        "mainTech": [
+          ""
+        ],
+        "technologies": [
+          "Website Handling",
+          "Team Management"
+        ]
+      },
+      {
+        "company": "Red And White Multimedia Education",
+        "title": "Intern",
+        "years": "07.2024 - 10.2025",
+        "mainTech": [
+          "Full Stack Developer"
+        ],
+        "technologies": [
+          "HTML5",
+          "CSS3",
+          "Bootstrap",
+          "JavaScript",
+          "React Js",
+          "Node.js",
+          "Mongo DB"
+        ]
+      }
+    ]
+  }
